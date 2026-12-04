@@ -1,0 +1,15 @@
+# Local files and caches
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Outputs from the coding examples
+population.csv
+heat-diffusion
+
+# Internal development
+/internal/evals/
